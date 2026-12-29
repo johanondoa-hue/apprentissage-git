@@ -1,0 +1,3 @@
+Bienvenue dans mon apprentissage de Git !
+
+je découvre aujourd'hui la gestion des versions et le développement collaboratif.
