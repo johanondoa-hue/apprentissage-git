@@ -8,3 +8,5 @@ je découvre aujourd'hui la gestion des versions et le développement collaborat
 Mon objectif est de maîtriser le développement collaboratif.
 
 Je travaille actuellement sur la branche feature-login.
+
+Je découvre maintenant le travail collaboratif sur GitHub.
