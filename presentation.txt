@@ -1,4 +1,4 @@
-Bienvenue dans mon apprentissage de Git !
+Bienvenue dans mon projet de développement logiciel !
 
 je découvre aujourd'hui la gestion des versions et le développement collaboratif.
 
